@@ -1,5 +1,6 @@
 const homeDiv = document.createElement("div");
 homeDiv.setAttribute("id", "homeDiv");
+homeDiv.classList = "contentDiv";
 
 
 const restName = document.createElement("h1");

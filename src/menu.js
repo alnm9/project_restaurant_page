@@ -1,5 +1,6 @@
 const menuDiv = document.createElement("div");
-menuDiv.setAttribute("class", "menuContainer");
+menuDiv.setAttribute("id", "menuDiv");
+menuDiv.classList = "contentDiv";
 
 
 function createDiv(num) {
@@ -10,6 +11,7 @@ function createDiv(num) {
 
         const textDiv = document.createElement("div");
         textDiv.setAttribute("id", `textDiv` + `${i}`);
+        textDiv.classList = "textDiv";
 
         const title = document.createElement("h1");
         const price = document.createElement("p");
@@ -21,6 +23,7 @@ function createDiv(num) {
 
         const imageDiv = document.createElement("div");
         imageDiv.setAttribute("id", `imageDiv` + `${i}`);
+        imageDiv.classList = "imageDiv";
 
 
         container.append(textDiv, imageDiv);

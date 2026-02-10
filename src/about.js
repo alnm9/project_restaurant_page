@@ -1,5 +1,6 @@
 const aboutDiv = document.createElement("div");
 aboutDiv.setAttribute("id", "aboutDiv");
+aboutDiv.classList = "contentDiv";
 
 
 
