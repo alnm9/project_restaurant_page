@@ -1,11 +1,18 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
 body {
     background-color: rgb(161, 205, 255);
-    height: 98vh;
+    height: 99vh;
+    display: grid;
+    grid-template-rows: 1fr 8fr;
 }
 
 header {
     background-color: bisque;
-    height: 15%;
     display: flex;
 
     justify-content: center;
@@ -21,7 +28,60 @@ nav {
 #content {
     background-color: chocolate;
     display: flex;
-
     justify-content: center;
-    align-items: center;
+    padding: 135px 0;
+    /* align-items: center; */
 }
+
+
+.contentDiv {
+    /* border: 2px black dotted; */
+    /* height: 70%; */
+    width: 850px;
+    padding: 20px 50px;
+
+}
+
+#homeDiv {
+    text-align: center;
+}
+
+#restName {
+    letter-spacing: 1.5px;
+    font-size: 37px;
+    text-decoration: 2px wavy underline;
+    text-underline-offset: 6px;
+}
+
+#restPres {
+    font-size: 20px;
+    letter-spacing: 2px;
+    line-height: 1.4em;
+    margin-top: 55px;
+    padding: 0 45px;
+}
+
+#restInfo {
+    margin-top: 110px;
+
+}
+
+#restInfo>h2 {
+    font-size: 28px;
+    letter-spacing: 1px;
+    margin-bottom: 35px;
+    text-decoration: 2px wavy underline;
+    text-underline-offset: 5px;
+}
+
+#restInfo>div>p {
+    margin-top: 28px;
+    font-size: 20px;
+    letter-spacing: 1px;
+    font-style: italic;
+}
+
+
+.textDiv {}
+
+.imageDiv {}
