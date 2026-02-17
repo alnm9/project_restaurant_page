@@ -1,42 +1,123 @@
+@font-face {
+    font-family: 'zilla_slab';
+    src: url('./fonts/zillaslab-regular-webfont.woff2') format('woff2'),
+        url('./fonts/zillaslab-regular-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+@font-face {
+    font-family: 'zilla_slab';
+    src: url('./fonts/zillaslab-italic-webfont.woff2') format('woff2'),
+        url('./fonts/zillaslab-italic-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: italic;
+
+}
+
+@font-face {
+    font-family: 'zilla_slab';
+    src: url('./fonts/zillaslab-semibold-webfont.woff2') format('woff2'),
+        url('./fonts/zillaslab-semibold-webfont.woff') format('woff');
+    font-weight: bold;
+    font-style: normal;
+
+}
+
+
+
+@font-face {
+    font-family: 'zilla_slab';
+    src: url('./fonts/zillaslab-semibolditalic-webfont.woff2') format('woff2'),
+        url('./fonts/zillaslab-semibolditalic-webfont.woff') format('woff');
+    font-weight: bold;
+    font-style: italic;
+
+}
+
+
+:root {
+    --div-backgroundColor: rgba(255, 255, 255, 0.432);
+    --body-Color: rgb(139, 109, 194);
+    --header-Color: rgb(183, 166, 218);
+}
+
+
+
 * {
+    font-family: "zilla_slab";
     padding: 0;
     margin: 0;
     box-sizing: border-box;
 }
 
 body {
-    background-color: rgb(161, 205, 255);
+    background-color: var(--body-Color);
     height: 98vh;
+    position: relative;
 }
 
 header {
-    background-color: bisque;
+    position: sticky;
+    top: 0px;
+    background-color: var(--header-Color);
     height: 115px;
     display: flex;
-
     justify-content: center;
     align-items: center;
+    box-shadow: 0 8px 7px 0 rgba(0, 0, 0, 0.342);
+    z-index: 2;
 
 }
 
 nav {
+    width: 60%;
     display: flex;
-    gap: 6rem;
+    justify-content: space-around;
 }
 
+button {
+    background-color: transparent;
+    border: none;
+    font-size: 27px;
+    letter-spacing: 2px;
+    padding: 12px 18px;
+    font-weight: bold;
+    color: rgba(0, 0, 0, 0.815);
+}
+
+button:hover {
+    background-color: rgba(0, 0, 0, 0.151);
+    cursor: pointer;
+    border-radius: 35px;
+}
+
+
 #content {
-    background-color: chocolate;
+    background-color: transparent;
     display: flex;
-    min-height: 100%;
     justify-content: center;
     padding: 150px 0;
+    color: rgba(0, 0, 0, 0.705);
+
 }
 
 
 .contentDiv {
-
     width: 850px;
-    padding: 20px 50px;
+    min-height: 450px;
+    padding: 10px 40px;
+}
+
+#homeDiv,
+#aboutDiv {
+    background-color: var(--div-backgroundColor);
+    outline: 8px dotted rgba(17, 5, 5, 0.466);
+    outline-offset: 7px;
+    width: 780px;
+    padding: 55px 40px;
+    border-radius: 18rem;
 
 }
 
@@ -48,17 +129,18 @@ nav {
 
 #restName {
     letter-spacing: 1.5px;
-    font-size: 37px;
+    font-size: 34px;
     text-decoration: 2px wavy underline;
     text-underline-offset: 6px;
 }
 
 #restPres {
-    font-size: 20px;
+    font-size: 18px;
     letter-spacing: 2px;
     line-height: 1.4em;
     margin-top: 55px;
     padding: 0 45px;
+
 }
 
 #restInfo {
@@ -79,6 +161,7 @@ nav {
     font-size: 20px;
     letter-spacing: 1px;
     font-style: italic;
+    font-weight: bold;
 }
 
 /* MENU */
@@ -94,9 +177,8 @@ nav {
     height: 290px;
     outline: 6px rgba(0, 0, 0, 0.5) dotted;
     outline-offset: 2px;
-
     display: flex;
-    background-color: rgba(255, 255, 255, 0.432);
+    background-color: var(--div-backgroundColor);
 }
 
 #menuDiv>div:nth-child(2n) {
@@ -118,6 +200,7 @@ nav {
     text-underline-offset: 2px;
     line-height: 1.2em;
     font-style: italic;
+    font-weight: bold;
 }
 
 .textDiv>p {
@@ -144,7 +227,7 @@ nav {
     text-align: center;
     display: flex;
     flex-direction: column;
-    gap: 180px;
+    gap: 140px;
     letter-spacing: 1px;
 
 }
@@ -163,10 +246,12 @@ nav {
 }
 
 #aboutDiv>div>p {
-    font-size: 23px;
+    font-size: 21px;
 }
 
 #aboutDiv>p {
     font-weight: bold;
     font-size: 18px;
+    margin-bottom: 50px;
+    margin-top: -20px;
 }
